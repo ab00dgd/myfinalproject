@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplicationfinal"
+        tools:targetApi="31">
+        <activity
+            android:name=".GridItemMeal"
+            android:exported="false" />
+        <activity
+            android:name=".lay12"
+            android:exported="false" />
+        <activity
+            android:name=".lay11"
+            android:exported="false" />
+        <activity
+            android:name=".lay10"
+            android:exported="false" />
+        <activity
+            android:name=".lay9"
+            android:exported="false" />
+        <activity
+            android:name=".lay8"
+            android:exported="false" />
+        <activity
+            android:name=".lay7"
+            android:exported="false" />
+        <activity
+            android:name=".lay6"
+            android:exported="false" />
+        <activity
+            android:name=".lay5"
+            android:exported="false" />
+        <activity
+            android:name=".lay4"
+            android:exported="false" />
+        <activity
+            android:name=".lay3"
+            android:exported="false" />
+        <activity
+            android:name=".lay2"
+            android:exported="false" />
+        <activity
+            android:name=".lay1"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
